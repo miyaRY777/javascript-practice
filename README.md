@@ -15,3 +15,5 @@ Udemy講座（世界のアオキ）の練習問題セット置き場。
 - `practice/19-20/`：ユーザー定義関数
 - `practice/21-23/`：String・Map
 - `practice/24/`：コールバック関数
+- `practice/25-27/`：アロー関数・forEach・filter/find/map・Object
+- `practice/28-31/`：this・メソッドチェーン・スコープ＋セクション1総仕上げ
